@@ -1,11 +1,13 @@
 name: zound
 description: Zound music app
 publish_to: none
-version: 0.1.0+1
+version: 0.2.0+2
 environment:
   sdk: ">=3.3.0 <4.0.0"
 dependencies:
   flutter:
     sdk: flutter
+  http: ^1.2.0
+  just_audio: ^0.9.40
 flutter:
   uses-material-design: true
